@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ------------ HEADER ------------ */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.header .left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header ol {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  font-size: 15px;
+  color: #4b4b4b;
+}
+
+.header .rghit button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ------------ MAIN HERO ------------ */
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.main .left {
+  width: 50%;
+}
+
+.main h1 {
+  font-size: 45px;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.main button {
+  padding: 12px 26px;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.main .rghit img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+/* ------------ SERVICES SECTION ------------ */
+
+.footer {
+  padding: 70px 0;
+  background: #ffffff;
+}
+
+.footer h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 45px;
+}
+
+/* GRID EXACT LIKE IMAGE */
+.services-grid {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+
+
+.box {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+  width: 300px;
+}
+
+.box h4 {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.box p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.box button {
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* GREEN CARD */
+.box:first-child {
+  background: #14a66d;
+  border: none;
+  color: #fff;
+}
+
+.box:first-child p,
+.box:first-child button {
+  color: #fff;
+}
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
